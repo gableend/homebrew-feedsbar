@@ -1,6 +1,6 @@
 cask "feedsbar" do
-  version "1.2.21"
-  sha256 "3b60db1cd525bc053983824d25e2793e0ca0e5d70e559643824b06a815d7ac58"
+  version "1.2.22"
+  sha256 "2c2579b434f172e7e3b4ed8b00d8fffa034af96f5fbfbac4030a93a0023a4121"
 
   url "https://feeds.bar/releases/FeedsBar-#{version}.dmg"
   name "FeedsBar"
